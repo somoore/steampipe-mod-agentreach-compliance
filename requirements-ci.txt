@@ -4,7 +4,7 @@
 #   pip download --no-deps pyyaml==6.0.3 -d /tmp/wheels
 #   pip hash /tmp/wheels/*Requires-Python* /tmp/wheels/*
 # Dependabot watches this file (pip ecosystem in .github/dependabot.yml).
-pyyaml==6.0.3 \
+pyyaml==6.0.4 \
     --hash=sha256:c2514fceb77bc5e7a2f7adfaa1feb2fb311607c9cb518dbc378688ec73d8292f \
     --hash=sha256:9c57bb8c96f6d1808c030b1687b9b5fb476abaa47f0db9c0101f5e9f394e97f4 \
     --hash=sha256:efd7b85f94a6f21e4932043973a7ba2613b059c4a000551892ac9f1d11f5baf3 \
